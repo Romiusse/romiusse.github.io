@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://romiusse.github.io/sitemap.xml
