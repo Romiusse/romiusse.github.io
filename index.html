@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9f3e8">
-  <meta name="description" content="Головоломки Rmsse Apps для Android: «Узоры», «Семечки» и «Котики по комнатам».">
+  <meta name="description" content="Головоломки Rmsse Apps для Android и iPhone. «Узоры», «Семечки» и «Котики по комнатам».">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Rmsse Apps — спокойные головоломки">
@@ -13,6 +13,11 @@
   <meta property="og:image:alt" content="Расписанные плитки, тетрадь и рыжий кот на столе">
   <title>Rmsse Apps — спокойные головоломки</title>
   <link rel="stylesheet" href="site.css">
+  <style>
+    .store-links { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; margin-top: auto; }
+    .store-links .store { margin-top: 0; padding-inline: .84em; }
+    .game { scroll-margin-top: 18px; }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -33,7 +38,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <h1 id="hero-title">Спокойные<br class="hero-break"> головоломки</h1>
-        <p>Три игры для Android. Собирайте плитки, вычёркивайте пары цифр и расселяйте котят. Можно играть без интернета.</p>
+        <p>Расписывайте тарелки, ищите пары чисел и расселяйте котят. Три игры для Android, две из них есть и на iPhone. Можно играть без интернета.</p>
         <a class="action primary" href="#games">Выбрать игру</a>
       </div>
       <picture class="hero-picture">
@@ -48,34 +53,43 @@
     <section class="catalog" id="games" aria-labelledby="games-title">
       <h2 id="games-title">Наши игры</h2>
       <div class="game-grid">
-        <article class="game uzory" aria-labelledby="uzory-title">
+        <article id="uzory" class="game uzory" aria-labelledby="uzory-title">
           <img class="cover" src="assets/uzory-cover.webp" width="900" height="600" alt="" loading="lazy" decoding="async">
           <div class="game-body">
             <img class="game-icon" src="assets/uzory-icon.webp" width="70" height="70" alt="" loading="lazy">
             <h3 id="uzory-title">Узоры</h3>
-            <p>Собирайте по три плитки с одинаковым узором. Каждая тройка расписывает часть тарелки.</p>
-            <a class="action store" href="https://www.rustore.ru/catalog/app/org.gamelab.uzory" aria-label="Открыть в RuStore: Узоры">Открыть в RuStore</a>
+            <p>Соберите три одинаковые плитки, чтобы на тарелке появился узор. В маджонге ищите пары открытых плиток. На Android каждый день доступна новая раскладка.</p>
+            <div class="store-links">
+              <a class="action store" href="https://www.rustore.ru/catalog/app/org.gamelab.uzory" aria-label="Узоры в RuStore">RuStore</a>
+              <a class="action store" href="https://apps.apple.com/ru/app/id6840949293" aria-label="Узоры в App Store">App Store</a>
+            </div>
             <a class="privacy-link" href="#privacy-uzory">Политика конфиденциальности</a>
           </div>
         </article>
 
-        <article class="game semechki" aria-labelledby="semechki-title">
+        <article id="semechki" class="game semechki" aria-labelledby="semechki-title">
           <img class="cover" src="assets/semechki-cover.webp" width="900" height="600" alt="" loading="lazy" decoding="async">
           <div class="game-body">
             <img class="game-icon" src="assets/semechki-icon.webp" width="70" height="70" alt="" loading="lazy">
             <h3 id="semechki-title">Семечки</h3>
-            <p>Вычёркивайте одинаковые цифры и пары с суммой 10. Очистите тетрадный лист, чтобы получить пятёрку.</p>
-            <a class="action store" href="https://www.rustore.ru/catalog/app/org.gamelab.semechki" aria-label="Открыть в RuStore: Семечки">Открыть в RuStore</a>
+            <p>Вычёркивайте одинаковые цифры или пары с суммой 10. Очистите тетрадный лист и попробуйте получить пятёрку. В игре 600 уровней и классический режим.</p>
+            <div class="store-links">
+              <a class="action store" href="https://www.rustore.ru/catalog/app/org.gamelab.semechki" aria-label="Семечки в RuStore">RuStore</a>
+              <a class="action store" href="https://apps.apple.com/ru/app/id6839356349" aria-label="Семечки в App Store">App Store</a>
+            </div>
+            <a class="privacy-link" href="/semechki/privacy/">Конфиденциальность на iPhone</a>
           </div>
         </article>
 
-        <article class="game kotiki" aria-labelledby="kotiki-title">
+        <article id="kotiki" class="game kotiki" aria-labelledby="kotiki-title">
           <img class="cover" src="assets/kotiki-cover.webp" width="900" height="600" alt="" loading="lazy" decoding="async">
           <div class="game-body">
             <img class="game-icon" src="assets/kotiki-icon.webp" width="70" height="70" alt="" loading="lazy">
             <h3 id="kotiki-title">Котики по комнатам</h3>
-            <p>Расселите котят так, чтобы в каждом ряду, столбце и комнате было по одному.</p>
-            <a class="action store" href="https://www.rustore.ru/catalog/app/org.gamelab.kotiki" aria-label="Открыть в RuStore: Котики по комнатам">Открыть в RuStore</a>
+            <p>Поселите по котёнку в каждой комнате, строке и столбце. Два котёнка не могут сидеть рядом даже по диагонали.</p>
+            <div class="store-links">
+              <a class="action store" href="https://www.rustore.ru/catalog/app/org.gamelab.kotiki" aria-label="Котики по комнатам в RuStore">RuStore</a>
+            </div>
             <a class="privacy-link" href="#privacy-kotiki">Политика конфиденциальности</a>
           </div>
         </article>
